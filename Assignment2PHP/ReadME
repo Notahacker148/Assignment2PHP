@@ -1,0 +1,27 @@
+Hello, Prof!
+
+I made this to apologize for what is likely going to be very messy code going ahead, and the comments that are time stamped but a little
+incoherent, at several points I thought I was done, when I went to check, and a small issue became an hour long search for the right answer,
+I left in those comments as a history of this, it took approximately 4 hours, and most of it was lost on simple things that went over my head
+or that I just couldnt see because I'd been staring for so long!
+
+Either way, I apologize in advance, I don't know how to make this look nicer! The CSS is mostly cobbled together, in the aftermath of everything
+so it's very basic, but, I picked some colors to at least not hurt your eyes!
+
+
+Instructions for SQL DATABASE CREATION:
+
+Create DATABASE Pizza_DB;
+
+CREATE TABLE pizza_orders (
+  id INT AUTO_INCREMENT PRIMARY KEY,
+  Name VARCHAR(100),
+  Phone VARCHAR(20),
+  Size VARCHAR(20),
+  Crust VARCHAR(20),
+  Toppings TEXT,
+  order_time TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
+
+
+

@@ -1,0 +1,147 @@
+/* You would think, I'd have guessed that * existed as a pick all from sql, but no, I figured this little fella out from
+the couple hours earlier I spent scouring the internet for a way to resolve the database issues, I used to use html but this is better*/
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    /* Cant describe it but this font is very pizza-ee? I think it's alright honestly */
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    background-color: #fdf6f0;
+    color: #333;
+    /* Luckily hit the sweet spot pretty quick here, got a lot of colors from the color picker that the CSS Prof gave us
+    , I also searched up pizza colors if im being honest*/
+    line-height: 1.6;
+    padding: 20px;
+}
+
+a {
+    text-decoration: none;
+    color: white;
+}
+.Thankyou {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+}
+.Header {
+    width:100%;
+    height: 80px;
+    display: flex;
+    justify-content: space-between;
+    background-color: #d1163b;
+    text-align: center;
+    border-radius: 8px;
+
+}
+
+.Header h1 {
+     font-size: 2.5rem;
+     margin-bottom: 10px;
+    padding: 15px;
+ }
+
+.HeaderButtons {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    gap: 1rem;
+    /* Single handedly making this website look less terrible, without it, the bloody buttons run off the header color bar*/
+    padding: 15px;
+}
+/* I may or may not have gone looking through the CSS slides from our morning class for this one */
+.HeaderButtons a:hover {
+     text-decoration: underline;
+ }
+.FormHeader {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 40px;
+    text-align: center;
+}
+.FormHeader h2 {
+    /* Any bigger than this and it looks monsterous */
+     font-size: 2rem;
+    /* I reuse this color at lot, looking back as I comment, I should have just made it a variable at the top for
+    better ease of use instead of ctr c + ctr v*/
+     color: #d1163b;
+ }
+.FormWrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 3rem;
+    /* The magic begins here, was a little bit of a head scratcher since the box-shadow is cool but still a bit unfamiliar, however
+     I wanted to go with the reciept type of feeling, and I didn't think it needed to be too horribly fancy for a basic form */
+    max-width: 600px;
+    margin: 30px auto;
+    background-color: #fff;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+
+.Form,
+.form-group {
+    margin-bottom: 20px;
+}
+
+label {
+    /* Probably could have used flex here, but, block just felt easier to use, and admittedly, it was*/
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+input[type="text"],
+input[type="tel"],
+select {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.SizePicker input[type="radio"] {
+    margin-right: 8px;
+}
+
+.checkbox-group input[type="checkbox"] {
+    margin-right: 8px;
+}
+
+/* Submit Button learned this one in CSS class, pretty neat feature , and I like the reds */
+button[type="submit"] {
+    background-color: #d62828;
+    color: #fff;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 6px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+/* Learned this one in CSS class, pretty neat feature , and I like the reds */
+button[type="submit"]:hover {
+    background-color: #a61c1c;
+}
+
+/* Footer stuff */
+footer {
+    margin-top: 50px;
+    text-align: center;
+    padding: 20px;
+    background-color: #eee;
+    border-radius: 8px;
+}
+
+footer h2 {
+    font-size: 1.5rem;
+    color: #333;
+}
+
